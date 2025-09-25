@@ -1,0 +1,15 @@
+# Global owners (fallback)
+* @aurenworks/maintainers
+
+# Areas (adjust teams as you create them)
+# API / Worker / Schemas
+/aurenworks-api/ @aurenworks/backend-maintainers
+/aurenworks-worker/ @aurenworks/backend-maintainers
+/aurenworks-schemas/ @aurenworks/backend-maintainers
+# Frontend
+/aurenworks-studio/ @aurenworks/frontend-maintainers
+/aurenworks-portal/ @aurenworks/frontend-maintainers
+# Docs / Infra / Meta
+/aurenworks-docs/ @aurenworks/docs-maintainers
+/aurenworks-infra/ @aurenworks/infra-maintainers
+/aurenworks/ @aurenworks/maintainers
